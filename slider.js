@@ -12,16 +12,16 @@ let dotes = document.querySelectorAll('.dot')
 
 
 right.addEventListener('click', () => {
-  rightangle();
 
 
+  leftangle();
 
 
 })
 
 
 left.addEventListener('click', () => {
-  leftangle();
+  rightangle();
 
 
 })
